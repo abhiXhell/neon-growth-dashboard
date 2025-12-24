@@ -1,0 +1,10 @@
+Flask
+requests
+python-dotenv
+google-generativeai
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+roboflow
+gunicorn

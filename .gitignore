@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.json
+!monitor_status.json
+# Keep monitor_status.json if it's needed for initial state, 
+# but usually we don't commit it if it changes. 
+# Better to ignore it if it's dynamic.
+monitor_status.json
+plant_heights.csv
+latest_plant_image_*.jpg
