@@ -1,4 +1,5 @@
 Flask
+gunicorn
 requests
 python-dotenv
 google-generativeai
@@ -7,4 +8,7 @@ google-auth
 google-auth-oauthlib
 google-auth-httplib2
 roboflow
-gunicorn
+opencv-python-headless
+Pillow
+PyYAML
+werkzeug
